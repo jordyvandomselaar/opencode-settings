@@ -1,0 +1,35 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "theme": "catppuccin",
+  "mcp": {
+    "context7": {
+      "type": "local",
+      "command": ["npx", "-y", "@upstash/context7-mcp"],
+      "enabled": true
+    }
+  },
+  "provider": {},
+  "permission": {
+    "read": {
+      "*": "allow",
+      "*.env": "deny",
+      "*.env.*": "deny",
+      "*.env.example": "allow"
+    },
+    "skill": {
+      "*": "allow",
+      "skill-builder": "allow",
+      "slash-command-builder": "allow",
+      "agent-builder": "allow",
+      "branch-diff-reviewer": "allow",
+      "test-writing": "allow",
+      "todo-ticket-reminder": "allow"
+    },
+    "bash": {
+      "git push": "ask",
+      "git push*": "ask",
+      "*": "allow"
+    }
+  },
+  "autoupdate": true
+}
